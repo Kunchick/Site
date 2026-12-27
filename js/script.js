@@ -1,3 +1,5 @@
+import { saveApplication } from './firebase.js';
+
 document.addEventListener('DOMContentLoaded', () => {
 
   /* --- Анимация появления при скролле --- */
@@ -40,15 +42,25 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --- Форма заявки --- */
   const form = document.getElementById('contactForm');
   const success = document.getElementById('formSuccess');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    if (!name || !phone) { alert('Заполните имя и телефон'); return; }
-    console.log('Заявка:', { name, phone, message: document.getElementById('message').value });
-    success.style.display = 'block'; form.reset();
+  form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const message = document.getElementById('message').value.trim();
+  
+  if (!name || !phone) { alert('Заполните имя и телефон'); return; }
+
+  // Сохраняем в Firebase
+  const ok = await saveApplication({ name, phone, message });
+  
+  if (ok) {
+    success.style.display = 'block';
+    form.reset();
     setTimeout(() => success.style.display = 'none', 5000);
-  });
+  } else {
+    alert('Ошибка при отправке. Попробуйте позже.');
+  }
+});
 
   /* ---------- АНИМАЦИЯ СЧЁТЧИКОВ СТАТИСТИКИ ---------- */
   const statNumbers = document.querySelectorAll('.stat-number');
