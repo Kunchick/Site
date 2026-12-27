@@ -103,9 +103,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- МОДАЛКА ТОВАРА ---------- */
   const PRODUCTS = {
-    1: { name: 'Резиновая крошка', desc: 'Фракция 1–3 мм, любые цвета. Основа для бесшовных покрытий.', price: '60 ₽ <span>/ кг</span>', img: 'img/product-1.png' },
-    2: { name: 'Полиуретановый клей', desc: 'Прочное связующее для резиновой крошки.', price: '400 ₽ <span>/ кг</span>', img: 'img/product-2.png' },
-    3: { name: 'Пигмент', desc: 'Стойкие красители для цветных покрытий.', price: '300 ₽ <span>/ кг</span>', img: 'img/product-3.png' }
+    1: { name: 'Резиновая крошка', desc: 'Фракция 1–3 мм, любые цвета. Основа для бесшовных покрытий.', price: '60 ₽ <span>/ кг</span>', img: 'img/product-1.jpg' },
+    2: { name: 'Полиуретановый клей', desc: 'Прочное связующее для резиновой крошки.', price: '400 ₽ <span>/ кг</span>', img: 'img/product-2.jpg' },
+    3: { name: 'Пигмент', desc: 'Стойкие красители для цветных покрытий.', price: '300 ₽ <span>/ кг</span>', img: 'img/product-3.jpg' }
   };
 
   const modal = document.getElementById('productModal');
