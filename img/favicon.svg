@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#E55A2B"/>
+    </linearGradient>
+    <!-- Текстура резиновой крошки -->
+    <pattern id="crumb" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CC4A1F" opacity="0.6"/>
+      <circle cx="6" cy="3" r="0.8" fill="#FFB07A" opacity="0.5"/>
+      <circle cx="3" cy="6" r="1" fill="#CC4A1F" opacity="0.5"/>
+      <circle cx="7" cy="7" r="0.7" fill="#FFD4B0" opacity="0.4"/>
+      <circle cx="1" cy="5" r="0.6" fill="#B83D15" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <!-- Основа плитки -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Текстура крошки -->
+  <rect width="64" height="64" rx="14" fill="url(#crumb)"/>
+  <!-- Буква С -->
+  <text x="50%" y="56%" text-anchor="middle" 
+        font-family="Arial Black, sans-serif" font-weight="900" 
+        font-size="38" fill="#fff" 
+        style="text-shadow: 0 2px 4px rgba(0,0,0,0.3)">С</text>
+</svg>
