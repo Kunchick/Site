@@ -112,7 +112,7 @@ p  { font-size: clamp(1rem, 2vw, 1.125rem); margin-bottom:16px; }
 .hero { min-height:600px; display:flex; align-items:center; justify-content:center; text-align:center;
   color:#fff; padding:100px 20px 80px;
   background: linear-gradient(rgba(20,20,25,.55), rgba(20,20,25,.65)),
-              url('../img/hero-bg.png') center / cover no-repeat; }
+              url('../img/hero-bg.jpg') center / cover no-repeat; }
 .hero h1 { color:#fff; }
 .hero p { font-size:1.25rem; color: var(--color-text-light); max-width:640px; margin:0 auto 32px; }
 
